@@ -4,3 +4,6 @@ venv/
 __pycache__/
 *.pyc
 *.bak
+
+# Lab9：YOLO 模型檔不要上傳
+*.pt
